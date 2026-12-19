@@ -64,14 +64,19 @@ footer { margin-top: 32px; color: var(--muted); font-size: 0.85rem; border-top: 
       <p><strong>KO:</strong> DAL AI 어시스턴트는 활성 프로필 내에서 공식 HTTPS 웹 서비스(Gemini, ChatGPT 등)를 직접 열며, 선택한 텍스트는 사용자의 명시적 확인 후에만 전달됩니다. DAL은 자체 생성형 AI 추론 서버나 프록시를 운영하지 않습니다.</p>
     </div>
     <div class="card">
-      <h2>4. Data Retention &amp; Deletion (보관 및 삭제)</h2>
+      <h2>4. On-Device Webpage Translation &amp; Local Summary — Google ML Kit (온디바이스 웹페이지 번역 및 로컬 요약)</h2>
+      <p><strong>EN:</strong> Webpage translation (powered by Google Translate / ML Kit) and local page summaries run directly on your device after downloading the selected language pack. Webpage content and translated/summarized text are never sent to DAL servers or third parties, and these features are disabled in Incognito mode. For diagnostics and usage analytics, the Google ML Kit Translate SDK may collect device and app information, per-installation identifiers, configured source/target languages, performance metrics, event/error codes, and remote configuration diagnostics (via Firebase Remote Config and Firebase Installations), encrypted in transit over HTTPS and not shared with third parties.</p>
+      <p><strong>KO:</strong> DAL Browser의 웹페이지 번역(Google 번역 제공) 및 페이지 요약은 사용자가 선택한 언어팩을 기기에 다운로드한 뒤 기기 내에서 처리됩니다. 웹페이지 본문과 번역·요약 결과는 DAL 서버나 외부로 전송되지 않으며, 시크릿 모드에서는 번역 및 요약 기능이 비활성화됩니다. 다만 Google ML Kit Translate SDK는 기능 초기화·언어팩 다운로드·오류 코드·성능 지표(지연 시간), 기기/앱 정보, 설치별 비식별 ID, 설정된 원본/대상 언어 및 원격 구성 진단(Firebase Remote Config·Firebase Installations)을 HTTPS로 암호화하여 진단 및 사용 분석 목적으로 수집할 수 있으며, 제3자와 공유하지 않습니다.</p>
+    </div>
+    <div class="card">
+      <h2>5. Data Retention &amp; Deletion (보관 및 삭제)</h2>
       <p><strong>EN:</strong> You may delete your DAL commercial account at any time in-app or via our <a href="account-deletion.html">Account Deletion page</a>. Upon deletion, active sessions, installation bindings, and sealed purchase tokens are scrubbed. A minimal non-PII deletion tombstone and HMAC-hashed order/void audit records are retained solely for legal compliance and anti-fraud obligations. Local browser profiles on your device are never deleted.</p>
       <p><strong>KO:</strong> 사용자는 앱 내 설정 또는 <a href="account-deletion.html">계정 삭제 페이지</a>에서 언제든 상용 계정 삭제를 요청할 수 있습니다. 삭제 시 활성 세션·설치 바인딩·결제 토큰은 파기되며, 법적 의무 및 부정 사용 방지를 위한 최소한의 삭제 상태 기록(tombstone)과 해시된 주문/무효 감사 기록만 보관됩니다. 기기의 로컬 브라우저 프로필은 절대 삭제되지 않습니다.</p>
     </div>
     
     <footer>
       <strong>DAL Browser (달 브라우저)</strong> · Package: <code>org.dalbrowser.app</code> · Developer: Min90 · Contact: <a href="mailto:jongmin1990b@gmail.com">jongmin1990b@gmail.com</a><br>
-      Effective Date / 시행일: 2026-12-15
+      Effective Date / 시행일: 2026-12-19
     </footer>
   </div>
 </body>
